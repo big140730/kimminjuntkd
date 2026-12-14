@@ -366,6 +366,20 @@
   .refs b{display:block;font-size:10.5px;letter-spacing:.1em;color:#7a5c1f;margin-bottom:4px;}
   .refs li{padding-left:12px;position:relative;}
   .refs li::before{content:"·";position:absolute;left:3px;top:0;}
+  /* 가이드 본문 문단 규칙이 기존 컴포넌트 색을 덮지 않게 되돌린다 */
+  article.guide .price-main p{color:rgba(255,255,255,.78);font-size:12.5px;line-height:1.6;}
+  article.guide .price-main .amount{color:#fff;font-size:30px;margin:6px 0 2px;line-height:1.2;}
+  article.guide .price-main .amount small{color:rgba(255,255,255,.7);font-size:13px;}
+  article.guide .price-main .k{color:var(--gold-light);}
+  article.guide .price-main ul{margin-top:10px;}
+  article.guide .price-main li{color:rgba(255,255,255,.9);font-size:13px;line-height:1.55;}
+  article.guide p.note{font-size:12.5px;color:#5a4a24;line-height:1.62;}
+  article.guide p.inline-note{font-size:12.5px;color:var(--muted);line-height:1.7;}
+  article.guide .xlink p{font-size:12.5px;color:#4c566f;line-height:1.6;}
+  article.guide .sched-note{font-size:12px;color:var(--muted);line-height:1.66;}
+  article.guide .flow p{font-size:13px;color:#4c566f;line-height:1.7;}
+  article.guide .flow b{font-size:14.5px;}
+  article.guide .price-main + .card h3{color:var(--navy);}
 </style>
 </head>
 <body>
