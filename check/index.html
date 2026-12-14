@@ -91,6 +91,8 @@
   .hero p.sub{font-size:14.5px;color:var(--muted);max-width:30em;margin:0 auto;}
   .privacy{margin-top:12px;font-size:11.5px;color:var(--muted);display:inline-flex;align-items:center;gap:5px;background:rgba(21,36,83,.05);padding:5px 11px;border-radius:999px;}
   .privacy svg{width:12px;height:12px;flex:none;}
+  .tracks-links{margin-top:14px;text-align:center;font-size:12.5px;color:var(--muted);}
+  .tracks-links a{font-weight:800;color:var(--navy);text-decoration:underline;text-underline-offset:2px;}
 
   /* 트랙 카드 */
   .tracks{display:grid;gap:12px;margin:18px 0 8px;}
@@ -236,6 +238,7 @@
         </span>
       </button>
     </div>
+    <p class="tracks-links"><a href="/kimminjuntkd/adult/">성인반 안내 자세히 보기</a> · <a href="/kimminjuntkd/winter/">겨울방학 집중반 안내</a></p>
     <p class="privacy" style="margin-top:14px">율하 꿈나무병원 건물 2층 · 평일 13:00~21:30 · 토 10:00~15:00</p>
   </section>
 
@@ -623,6 +626,7 @@
         '<button type="button" data-restart="child"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5"/></svg>다시 진단</button>' +
         '<button type="button" data-restart="adult">성인반 진단으로</button>' +
         '<a href="/kimminjuntkd/">도장 안내로</a>' +
+        '<a href="/kimminjuntkd/winter/">겨울방학 집중반</a>' +
       '</div>';
     bindRestart();
   }
@@ -676,7 +680,7 @@
       '<div class="again">' +
         '<button type="button" data-restart="adult"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5"/></svg>다시 진단</button>' +
         '<button type="button" data-restart="child">초등·유치부 진단으로</button>' +
-        '<a href="/kimminjuntkd/">도장 안내로</a>' +
+        '<a href="/kimminjuntkd/adult/">성인반 안내</a>' +
       '</div>';
     bindRestart();
   }
