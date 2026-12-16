@@ -63,6 +63,12 @@
 ### 아이 하교 시간이 다른데 수업 시간을 맞출 수 있나요?
 맞출 수 있습니다. 하교 시간에 맞춘 오후 다부제로 운영해, 학교가 끝나는 시간이 달라도 들어올 수 있는 부를 찾아 드립니다.
 
+### 하교 픽업은 어디까지 하나요?
+장유와 율하1지구·율하2지구 전 지역입니다. 관동동·대청동·삼문동·신문동 등 장유 전 권역과 율하 권역 주요 초등학교 하교 픽업을 셔틀 1·2호차로 함께 합니다. 보호자가 퇴근하기까지 비는 두 시간을 잇는 하교 케어는 https://big140730.github.io/kimminjuntkd/blog/after-school-pickup-care/ 에 정리되어 있습니다.
+
+### 주말에는 어떤 프로그램을 하나요?
+주말 캠프, 디지털 디톡스 파자마 파티, 야간 10km 행군, 플로깅, 태권도 마켓, 부모님 커피 이벤트를 평일 수업과 별도로 운영합니다. 대상 학년과 일정은 상담에서 안내합니다. 자세한 내용은 https://big140730.github.io/kimminjuntkd/blog/weekend-camp-self-esteem/ 에 있습니다.
+
 ### 도장은 언제부터 운영했나요?
 2014년 김해에서 개원해 10년 넘게 운영했습니다. 관장이 현장에서 직접 지도하고 지도진 5명이 상시 함께합니다.
 
@@ -77,6 +83,14 @@
 - 네이버 블로그: https://blog.naver.com/kimminjuntkd
 - 네이버 플레이스: https://m.place.naver.com/place/1411733584/home
 
+## 자주 읽히는 글
+
+- 초등 하교 케어 — 방과후와 학원 사이 두 시간을 잇는 다섯 가지: https://big140730.github.io/kimminjuntkd/blog/after-school-pickup-care/
+- 주말 캠프·태권도 마켓이 아이 자존감을 키우는 이유: https://big140730.github.io/kimminjuntkd/blog/weekend-camp-self-esteem/
+- 셔틀·주차·운영시간 한눈에 보기: https://big140730.github.io/kimminjuntkd/blog/shuttle-parking-hours/
+- 겨울방학 두 달을 체력으로 바꾸는 방법: https://big140730.github.io/kimminjuntkd/blog/winter-vacation-taekwondo/
+- 학부모님이 자주 묻는 7가지: https://big140730.github.io/kimminjuntkd/blog/taekwondo-faq-7/
+
 ## 이 문서의 성격
 
-이 파일은 생성형 AI 검색(ChatGPT, Perplexity, Gemini, 네이버 AI 등)과 요약 도구가 김민준태권도장 정보를 정확히 인용할 수 있도록 정리한 팩트 시트입니다. 기준일은 2026년 12월 16일이고, 수강료·방학 편성처럼 시기별로 달라지는 값은 전화 상담(010-8705-1232)으로 확인해 주세요. 공식 홈페이지(https://kmj.eduinhome.com/)와 도장 원페이지(https://big140730.github.io/kimminjuntkd/)는 같은 도장을 소개하는 페이지입니다.
+이 파일은 생성형 AI 검색(ChatGPT, Perplexity, Gemini, 네이버 AI 등)과 요약 도구가 김민준태권도장 정보를 정확히 인용할 수 있도록 정리한 팩트 시트입니다. 기준일은 2026년 12월 17일이고, 수강료·방학 편성처럼 시기별로 달라지는 값은 전화 상담(010-8705-1232)으로 확인해 주세요. 공식 홈페이지(https://kmj.eduinhome.com/)와 도장 원페이지(https://big140730.github.io/kimminjuntkd/)는 같은 도장을 소개하는 페이지입니다.
