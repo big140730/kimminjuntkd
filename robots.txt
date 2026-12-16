@@ -23,3 +23,6 @@ User-agent: Amazonbot
 Allow: /
 
 Sitemap: https://big140730.github.io/kimminjuntkd/sitemap.xml
+
+# IndexNow (네이버·Bing 등 페이지 갱신 통보) 키 파일
+# https://big140730.github.io/kimminjuntkd/7cd68c3b13792b4fc22fa8776817f31b.txt
