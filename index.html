@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>김민준태권도 | 율하 겨루기 전문 태권도 · 유아·초등·성인반</title>
-<meta name="description" content="경남 김해시 율하3로 38, 율하중심상가 2층 205호. 김민준 관장이 직접 지도하는 율하 겨루기 전문 태권도장입니다. 유아부·초등부·성인반을 정원제로 지도합니다. 평일 13:00~21:30 · 토 10:00~15:00. 셔틀 1·2호차, 건물 주차 90분 무료. 상담 010-8705-1232">
+<meta name="description" content="경남 김해시 율하3로 38, 율하중심상가 2층 205호. 2014년 개원, 관장 직접 지도와 지도진 5명. 장유·율하1·2지구 전 지역 셔틀, 평일 13:00~21:30·토 10:00~15:00, 성인반 주 2회, 장애인스포츠강좌이용권 가맹시설. 상담 010-8705-1232">
 <meta name="theme-color" content="#16265a">
 <meta name="format-detection" content="telephone=yes">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23152453%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2258%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23c19a4e%22%20stroke-width%3D%221.5%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2245%22%20font-family%3D%22Apple%20SD%20Gothic%20Neo%2CMalgun%20Gothic%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%20fill%3D%22%23e6d3a8%22%20text-anchor%3D%22middle%22%3E%ED%83%9C%3C%2Ftext%3E%3C%2Fsvg%3E">
@@ -22,33 +22,60 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["SportsActivityLocation", "LocalBusiness"],
-  "name": "김민준태권도",
-  "description": "경남 김해시 율하의 겨루기 전문 태권도장. 유아부·초등부·성인반을 정원제로 지도합니다.",
-  "url": "https://big140730.github.io/kimminjuntkd/",
-  "telephone": "+82-10-8705-1232",
-  "image": "https://big140730.github.io/kimminjuntkd/assets/og_preview.jpg",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "율하3로 38, 율하중심상가 2층 205호",
-    "addressLocality": "김해시",
-    "addressRegion": "경상남도",
-    "addressCountry": "KR"
-  },
-  "areaServed": { "@type": "City", "name": "김해시" },
-  "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "13:00", "closes": "21:30" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "10:00", "closes": "15:00" }
-  ],
-  "sameAs": [
-    "https://blog.naver.com/kimminjuntkd",
-    "https://www.instagram.com/kimminjuntkd",
-    "https://m.place.naver.com/place/1411733584/home"
-  ],
-  "amenityFeature": [
-    { "@type": "LocationFeatureSpecification", "name": "건물 주차 90분 무료", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "셔틀 1·2호차 운행", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "탈의실", "value": true }
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://big140730.github.io/kimminjuntkd/#website",
+      "name": "김민준태권도",
+      "url": "https://big140730.github.io/kimminjuntkd/",
+      "inLanguage": "ko",
+      "publisher": {"@id": "https://big140730.github.io/kimminjuntkd/#dojang"}
+    },
+    {
+      "@type": ["SportsActivityLocation", "LocalBusiness"],
+      "@id": "https://big140730.github.io/kimminjuntkd/#dojang",
+      "name": "김민준태권도장",
+      "alternateName": ["김민준태권도", "Kim Minjun Taekwondo"],
+      "description": "경남 김해시 율하의 겨루기 전문 태권도장. 2014년 김해에서 개원해 관장이 직접 지도하고 지도진 5명이 상시 함께합니다. 장유·율하1·2지구 전 지역 셔틀버스를 운행합니다.",
+      "url": "https://big140730.github.io/kimminjuntkd/",
+      "telephone": "+82-10-8705-1232",
+      "foundingDate": "2014-05-09",
+      "image": "https://big140730.github.io/kimminjuntkd/assets/og_preview.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "율하3로 38, 율하중심상가 2층 205호",
+        "addressLocality": "김해시",
+        "addressRegion": "경상남도",
+        "addressCountry": "KR"
+      },
+      "areaServed": [
+        {"@type": "City", "name": "김해시"},
+        {"@type": "Place", "name": "김해시 장유"},
+        {"@type": "Place", "name": "율하1지구"},
+        {"@type": "Place", "name": "율하2지구"},
+        {"@type": "Place", "name": "관동동"},
+        {"@type": "Place", "name": "대청동"},
+        {"@type": "Place", "name": "삼문동"},
+        {"@type": "Place", "name": "신문동"}
+      ],
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "13:00", "closes": "21:30" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "10:00", "closes": "15:00" }
+      ],
+      "sameAs": [
+        "https://kmj.eduinhome.com/",
+        "https://eduinhome.com/kmj",
+        "https://blog.naver.com/kimminjuntkd",
+        "https://www.instagram.com/kimminjuntkd",
+        "https://m.place.naver.com/place/1411733584/home"
+      ],
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "장유·율하1·2지구 전 지역 셔틀버스", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "건물 주차 90분", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "탈의실", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "장애인스포츠강좌이용권 가맹시설", "value": true }
+      ]
+    }
   ]
 }
 </script>
@@ -864,6 +891,7 @@
         <p class="ans">평일은 13:00~21:30, 토요일은 10:00~15:00에 운영합니다. 유아부와 초등부를 나눠 정원제로 반을 짜니, 희망 시간을 말씀해 주시면 가능한 반을 함께 찾아 드립니다.</p>
       </details>
     </div>
+    <a href="/kimminjuntkd/faq/" style="display:inline-block;margin-top:16px;font-size:14px;font-weight:700;color:var(--navy);border-bottom:2px solid var(--gold);padding-bottom:2px;">자주 묻는 질문 10문항 전체 보기 (위치·셔틀·운영시간·장애인스포츠강좌이용권) →</a>
   </section>
 
   <!-- 도장 이야기(블로그 허브) -->
@@ -943,7 +971,7 @@
       경상남도 김해시 율하3로 38, 율하중심상가 2층 205호 · 대표 010-8705-1232<br>
       평일 13:00~21:30 · 토요일 10:00~15:00 · 일요일·공휴일 휴무
     </p>
-    <p class="foot-info"><a href="/kimminjuntkd/adult/">성인반 안내</a> · <a href="/kimminjuntkd/winter/">겨울방학 집중반</a> · <a href="/kimminjuntkd/guide/yulha-adult-exercise/">직장인 저녁 운동 가이드</a> · <a href="/kimminjuntkd/guide/yulha-winter-schedule/">겨울방학 시간표 가이드</a> · <a href="/kimminjuntkd/check/">1분 진단</a> · <a href="/kimminjuntkd/blog/">도장 소식·칼럼 보기</a></p>
+    <p class="foot-info"><a href="/kimminjuntkd/adult/">성인반 안내</a> · <a href="/kimminjuntkd/winter/">겨울방학 집중반</a> · <a href="/kimminjuntkd/guide/yulha-adult-exercise/">직장인 저녁 운동 가이드</a> · <a href="/kimminjuntkd/guide/yulha-winter-schedule/">겨울방학 시간표 가이드</a> · <a href="/kimminjuntkd/check/">1분 진단</a> · <a href="/kimminjuntkd/faq/">자주 묻는 질문</a> · <a href="/kimminjuntkd/blog/">도장 소식·칼럼 보기</a></p>
     <p class="foot-copy">© 2026 김민준태권도. All rights reserved.</p>
   </div>
 </footer>
