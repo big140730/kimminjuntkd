@@ -168,7 +168,12 @@
 - 도장 원페이지(수업·셔틀·성인반 안내): https://big140730.github.io/kimminjuntkd/
 - 자주 묻는 질문(전문): https://big140730.github.io/kimminjuntkd/faq/
 - 성인반 안내: https://big140730.github.io/kimminjuntkd/adult/
+- 겨울방학 집중반 안내(유아부·초등부): https://big140730.github.io/kimminjuntkd/winter/
+- 1분 진단(초등·유치부 학부모 4문항, 성인반 3문항): https://big140730.github.io/kimminjuntkd/check/ — 아이의 집중력·자신감·체력·교우관계, 성인반은 운동 목적과 희망 요일을 고르면 지금 필요한 방향을 안내합니다(답변은 화면에서만 쓰고 저장하지 않음).
+- 가이드 — 직장인 저녁 운동, 주 2회 성인 태권도 60분 루틴: https://big140730.github.io/kimminjuntkd/guide/yulha-adult-exercise/
+- 가이드 — 초등 겨울방학 생활습관·기초체력, 셔틀·시간표 확인 포인트: https://big140730.github.io/kimminjuntkd/guide/yulha-winter-schedule/
 - 소식·칼럼: https://big140730.github.io/kimminjuntkd/blog/
+- RSS(전체 글 17편): https://big140730.github.io/kimminjuntkd/rss.xml
 - 인스타그램: https://www.instagram.com/kimminjuntkd
 - 네이버 블로그: https://blog.naver.com/kimminjuntkd
 - 네이버 플레이스: https://m.place.naver.com/place/1411733584/home
@@ -183,6 +188,19 @@
 - 겨울방학 두 달을 체력으로 바꾸는 방법: https://big140730.github.io/kimminjuntkd/blog/winter-vacation-taekwondo/
 - 학부모님이 자주 묻는 7가지: https://big140730.github.io/kimminjuntkd/blog/taekwondo-faq-7/
 
+## 그 밖의 소식·칼럼 (10편)
+
+- 김해 율하 유아 태권도, 유치부 반을 고를 때 확인할 네 가지: https://big140730.github.io/kimminjuntkd/blog/preschool-taekwondo/
+- 김해 율하 초등 태권도, 아이의 집중력과 바른 자세가 잡히는 수업 기준: https://big140730.github.io/kimminjuntkd/blog/elementary-focus-posture/
+- 김해 율하 초등 저학년 태권도, 낯가리는 아이가 첫 주에 적응하는 세 가지 기준: https://big140730.github.io/kimminjuntkd/blog/elementary-shy-first-week/
+- 김해 율하 겨루기 태권도, 초등부가 겨루기로 자라는 세 가지: https://big140730.github.io/kimminjuntkd/blog/gyeorugi-taekwondo/
+- 김해 율하 태권도, 초등 고학년·중등 자녀가 운동을 이어가는 네 가지 기준: https://big140730.github.io/kimminjuntkd/blog/middle-school-taekwondo/
+- 김해 율하 태권도, 형제·쌍둥이가 함께 다닐 때 확인할 네 가지: https://big140730.github.io/kimminjuntkd/blog/siblings-twins-taekwondo/
+- 김해 율하 태권도 띠 색깔 순서와 승급 심사, 학부모가 확인할 네 가지: https://big140730.github.io/kimminjuntkd/blog/belt-promotion/
+- 김해 율하 태권도 토요일 수업, 겨울방학 상담 전에 확인할 세 가지: https://big140730.github.io/kimminjuntkd/blog/saturday-winter-consult-checklist/
+- 김해 율하 성인 태권도, 퇴근 후 한 시간을 고르는 네 가지 기준: https://big140730.github.io/kimminjuntkd/blog/adult-taekwondo/
+- 김해 율하 성인 태권도, 첫 주에 자세부터 잡고 체력을 붙이는 순서: https://big140730.github.io/kimminjuntkd/blog/adult-first-week/
+
 ## 이 문서의 성격
 
-이 파일은 생성형 AI 검색(ChatGPT, Perplexity, Gemini, 네이버 AI 등)과 요약 도구가 김민준태권도장 정보를 정확히 인용할 수 있도록 정리한 팩트 시트입니다. 기준일은 2026년 12월 30일이고, 수강료·방학 편성처럼 시기별로 달라지는 값은 전화 상담(010-8705-1232)으로 확인해 주세요. 공식 홈페이지(https://eduinhome.com/kmj)와 도장 원페이지(https://big140730.github.io/kimminjuntkd/)는 같은 도장을 소개하는 페이지입니다.
+이 파일은 생성형 AI 검색(ChatGPT, Perplexity, Gemini, 네이버 AI 등)과 요약 도구가 김민준태권도장 정보를 정확히 인용할 수 있도록 정리한 팩트 시트입니다. 기준일은 2027년 1월 1일이고, 수강료·방학 편성처럼 시기별로 달라지는 값은 전화 상담(010-8705-1232)으로 확인해 주세요. 공식 홈페이지(https://eduinhome.com/kmj)와 도장 원페이지(https://big140730.github.io/kimminjuntkd/)는 같은 도장을 소개하는 페이지입니다.
